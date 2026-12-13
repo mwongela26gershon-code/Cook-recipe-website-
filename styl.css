@@ -1,0 +1,52 @@
+/* ===== 1. VARIABLES: change these to re-color the page ===== */
+:root {
+  --red: #c62828;
+  --cream: #fff8ee;
+  --dark: #2b2118;
+}
+
+/* ===== 2. BASE STYLES ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: Georgia, serif;
+  background: var(--cream);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+/* Keeps content in a readable column and centered */
+.container { max-width: 700px; margin: 0 auto; padding: 0 20px 40px; }
+
+/* ===== 3. HEADER ===== */
+header { background: var(--red); color: white; text-align: center; padding: 40px 20px; }
+header h1 { font-size: 2.2rem; }
+header p { margin-top: 8px; }
+
+/* ===== 4. RECIPE INFO BAR (time, servings) ===== */
+.info {
+  display: flex;
+  justify-content: space-around;   /* spreads the 3 boxes evenly */
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin: -24px 0 30px;            /* negative margin pulls it up over the header */
+  box-shadow: 0 2px 8px rgba(0,0,0,.12);
+  text-align: center;
+}
+.info strong { display: block; color: var(--red); }
+
+/* ===== 5. HEADINGS AND LISTS ===== */
+h2 { color: var(--red); margin: 30px 0 12px; }
+ul, ol { padding-left: 24px; }
+li { margin-bottom: 8px; }
+
+/* ===== 6. TIP BOX ===== */
+.tip {
+  background: #ffe9c7;
+  border-left: 5px solid var(--red);
+  padding: 14px 16px;
+  margin-top: 24px;
+  border-radius: 4px;
+}
+
+footer { text-align: center; padding: 20px; color: #7a6a5a; }
